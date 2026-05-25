@@ -1,0 +1,174 @@
+рав. 16, 2026 5:42:34 ПП lab10.MainController refreshTable
+INFO: Оновлення таблиці послуг.
+трав. 16, 2026 5:42:34 ПП lab10.MainController refreshTable
+INFO: Таблицю послуг оновлено.
+трав. 16, 2026 5:42:44 ПП lab10.MainController validateServiceItemsInBackground
+INFO: Користувач запустив фонову перевірку послуг.
+трав. 16, 2026 5:42:44 ПП lab10.MainController$1 call
+INFO: Початок фонової перевірки послуг.
+трав. 16, 2026 5:42:44 ПП lab10.MainController$1 call
+INFO: Перевірка послуги ID=1
+трав. 16, 2026 5:42:44 ПП lab10.MainController$1 call
+INFO: Фонову перевірку послуг завершено.
+трав. 16, 2026 5:42:44 ПП lab10.MainController lambda$validateServiceItemsInBackground$0
+INFO: Перевірку виконано успішно.
+трав. 16, 2026 5:47:28 ПП lab10.MainController refreshTable
+INFO: Оновлення таблиці послуг.
+трав. 16, 2026 5:47:28 ПП lab10.MainController refreshTable
+INFO: Таблицю послуг оновлено.
+трав. 16, 2026 5:48:19 ПП lab10.MainController addServiceItem
+INFO: Користувач додає нову послугу.
+трав. 16, 2026 5:48:19 ПП lab10.MainController addServiceItem
+INFO: Послугу успішно додано.
+трав. 16, 2026 5:48:19 ПП lab10.MainController refreshTable
+INFO: Оновлення таблиці послуг.
+трав. 16, 2026 5:48:19 ПП lab10.MainController refreshTable
+INFO: Таблицю послуг оновлено.
+трав. 16, 2026 5:48:32 ПП lab10.MainController addServiceItem
+INFO: Користувач додає нову послугу.
+трав. 16, 2026 5:48:32 ПП lab10.MainController addServiceItem
+INFO: Послугу успішно додано.
+трав. 16, 2026 5:48:32 ПП lab10.MainController refreshTable
+INFO: Оновлення таблиці послуг.
+трав. 16, 2026 5:48:32 ПП lab10.MainController refreshTable
+INFO: Таблицю послуг оновлено.
+трав. 16, 2026 5:48:36 ПП lab10.MainController updateServiceItem
+INFO: Користувач редагує послугу ID=3
+трав. 16, 2026 5:48:36 ПП lab10.MainController updateServiceItem
+INFO: Послугу успішно відредаговано ID=3
+трав. 16, 2026 5:48:36 ПП lab10.MainController refreshTable
+INFO: Оновлення таблиці послуг.
+трав. 16, 2026 5:48:36 ПП lab10.MainController refreshTable
+INFO: Таблицю послуг оновлено.
+трав. 16, 2026 5:48:38 ПП lab10.MainController updateServiceItem
+INFO: Користувач редагує послугу ID=3
+трав. 16, 2026 5:48:38 ПП lab10.MainController updateServiceItem
+INFO: Послугу успішно відредаговано ID=3
+трав. 16, 2026 5:48:38 ПП lab10.MainController refreshTable
+INFO: Оновлення таблиці послуг.
+трав. 16, 2026 5:48:38 ПП lab10.MainController refreshTable
+INFO: Таблицю послуг оновлено.
+трав. 16, 2026 5:48:48 ПП lab10.MainController addServiceItem
+INFO: Користувач додає нову послугу.
+трав. 16, 2026 5:48:48 ПП lab10.MainController addServiceItem
+INFO: Послугу успішно додано.
+трав. 16, 2026 5:48:48 ПП lab10.MainController refreshTable
+INFO: Оновлення таблиці послуг.
+трав. 16, 2026 5:48:48 ПП lab10.MainController refreshTable
+INFO: Таблицю послуг оновлено.
+трав. 16, 2026 5:48:51 ПП lab10.MainController updateServiceItem
+INFO: Користувач редагує послугу ID=4
+трав. 16, 2026 5:48:51 ПП lab10.MainController updateServiceItem
+INFO: Послугу успішно відредаговано ID=4
+трав. 16, 2026 5:48:51 ПП lab10.MainController refreshTable
+INFO: Оновлення таблиці послуг.
+трав. 16, 2026 5:48:51 ПП lab10.MainController refreshTable
+INFO: Таблицю послуг оновлено.
+трав. 16, 2026 5:49:08 ПП lab10.MainController updateServiceItem
+INFO: Користувач редагує послугу ID=4
+трав. 16, 2026 5:49:08 ПП lab10.MainController updateServiceItem
+INFO: Послугу успішно відредаговано ID=4
+трав. 16, 2026 5:49:08 ПП lab10.MainController refreshTable
+INFO: Оновлення таблиці послуг.
+трав. 16, 2026 5:49:08 ПП lab10.MainController refreshTable
+INFO: Таблицю послуг оновлено.
+трав. 16, 2026 5:49:25 ПП lab10.MainController updateServiceItem
+INFO: Користувач редагує послугу ID=4
+трав. 16, 2026 5:49:25 ПП lab10.MainController updateServiceItem
+INFO: Послугу успішно відредаговано ID=4
+трав. 16, 2026 5:49:25 ПП lab10.MainController refreshTable
+INFO: Оновлення таблиці послуг.
+трав. 16, 2026 5:49:25 ПП lab10.MainController refreshTable
+INFO: Таблицю послуг оновлено.
+трав. 16, 2026 5:49:40 ПП lab10.MainController searchServiceItems
+INFO: Користувач виконує пошук послуг за назвою.
+трав. 16, 2026 5:49:40 ПП lab10.MainController searchServiceItems
+INFO: Пошук завершено. Знайдено записів: 1
+трав. 16, 2026 5:49:42 ПП lab10.MainController refreshTable
+INFO: Оновлення таблиці послуг.
+трав. 16, 2026 5:49:42 ПП lab10.MainController refreshTable
+INFO: Таблицю послуг оновлено.
+трав. 16, 2026 5:49:45 ПП lab10.MainController validateServiceItemsInBackground
+INFO: Користувач запустив фонову перевірку послуг.
+трав. 16, 2026 5:49:45 ПП lab10.MainController$1 call
+INFO: Початок фонової перевірки послуг.
+трав. 16, 2026 5:49:45 ПП lab10.MainController$1 call
+INFO: Перевірка послуги ID=1
+трав. 16, 2026 5:49:45 ПП lab10.MainController$1 call
+INFO: Перевірка послуги ID=2
+трав. 16, 2026 5:49:45 ПП lab10.MainController$1 call
+INFO: Перевірка послуги ID=3
+трав. 16, 2026 5:49:45 ПП lab10.MainController$1 call
+INFO: Перевірка послуги ID=4
+трав. 16, 2026 5:49:45 ПП lab10.MainController$1 call
+INFO: Фонову перевірку послуг завершено.
+трав. 16, 2026 5:49:45 ПП lab10.MainController lambda$validateServiceItemsInBackground$0
+INFO: Перевірку виконано успішно.
+трав. 16, 2026 5:49:46 ПП lab10.MainController validateServiceItemsInBackground
+INFO: Користувач запустив фонову перевірку послуг.
+трав. 16, 2026 5:49:46 ПП lab10.MainController$1 call
+INFO: Початок фонової перевірки послуг.
+трав. 16, 2026 5:49:46 ПП lab10.MainController$1 call
+INFO: Перевірка послуги ID=1
+трав. 16, 2026 5:49:46 ПП lab10.MainController$1 call
+INFO: Перевірка послуги ID=2
+трав. 16, 2026 5:49:46 ПП lab10.MainController$1 call
+INFO: Перевірка послуги ID=3
+трав. 16, 2026 5:49:46 ПП lab10.MainController$1 call
+INFO: Перевірка послуги ID=4
+трав. 16, 2026 5:49:46 ПП lab10.MainController$1 call
+INFO: Фонову перевірку послуг завершено.
+трав. 16, 2026 5:49:46 ПП lab10.MainController lambda$validateServiceItemsInBackground$0
+INFO: Перевірку виконано успішно.
+трав. 16, 2026 9:39:04 ПП lab10.MainController refreshTable
+INFO: Оновлення таблиці послуг.
+трав. 16, 2026 9:39:04 ПП lab10.MainController refreshTable
+INFO: Таблицю послуг оновлено.
+трав. 16, 2026 9:57:24 ПП lab10.MainController validateServiceItemsInBackground
+INFO: Користувач запустив фонову перевірку послуг.
+трав. 16, 2026 9:57:24 ПП lab10.MainController$1 call
+INFO: Початок фонової перевірки послуг.
+трав. 16, 2026 9:57:24 ПП lab10.MainController$1 call
+INFO: Перевірка послуги ID=1
+трав. 16, 2026 9:57:24 ПП lab10.MainController$1 call
+INFO: Перевірка послуги ID=2
+трав. 16, 2026 9:57:24 ПП lab10.MainController$1 call
+INFO: Перевірка послуги ID=3
+трав. 16, 2026 9:57:24 ПП lab10.MainController$1 call
+INFO: Перевірка послуги ID=4
+трав. 16, 2026 9:57:24 ПП lab10.MainController$1 call
+INFO: Фонову перевірку послуг завершено.
+трав. 16, 2026 9:57:24 ПП lab10.MainController lambda$validateServiceItemsInBackground$0
+INFO: Перевірку виконано успішно.
+трав. 16, 2026 9:57:27 ПП lab10.MainController validateServiceItemsInBackground
+INFO: Користувач запустив фонову перевірку послуг.
+трав. 16, 2026 9:57:27 ПП lab10.MainController$1 call
+INFO: Початок фонової перевірки послуг.
+трав. 16, 2026 9:57:27 ПП lab10.MainController$1 call
+INFO: Перевірка послуги ID=1
+трав. 16, 2026 9:57:27 ПП lab10.MainController$1 call
+INFO: Перевірка послуги ID=2
+трав. 16, 2026 9:57:27 ПП lab10.MainController$1 call
+INFO: Перевірка послуги ID=3
+трав. 16, 2026 9:57:27 ПП lab10.MainController$1 call
+INFO: Перевірка послуги ID=4
+трав. 16, 2026 9:57:27 ПП lab10.MainController$1 call
+INFO: Фонову перевірку послуг завершено.
+трав. 16, 2026 9:57:27 ПП lab10.MainController lambda$validateServiceItemsInBackground$0
+INFO: Перевірку виконано успішно.
+трав. 16, 2026 9:57:38 ПП lab10.MainController validateServiceItemsInBackground
+INFO: Користувач запустив фонову перевірку послуг.
+трав. 16, 2026 9:57:38 ПП lab10.MainController$1 call
+INFO: Початок фонової перевірки послуг.
+трав. 16, 2026 9:57:38 ПП lab10.MainController$1 call
+INFO: Перевірка послуги ID=1
+трав. 16, 2026 9:57:38 ПП lab10.MainController$1 call
+INFO: Перевірка послуги ID=2
+трав. 16, 2026 9:57:38 ПП lab10.MainController$1 call
+INFO: Перевірка послуги ID=3
+трав. 16, 2026 9:57:38 ПП lab10.MainController$1 call
+INFO: Перевірка послуги ID=4
+трав. 16, 2026 9:57:38 ПП lab10.MainController$1 call
+INFO: Фонову перевірку послуг завершено.
+трав. 16, 2026 9:57:38 ПП lab10.MainController lambda$validateServiceItemsInBackground$0
+INFO: Перевірку виконано успішно.
